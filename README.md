@@ -1,12 +1,14 @@
 # Proyecto-Vision-Horror
 Proyecto para el ramo de visión por computadora.
-Consta de un Modelo YOLOv8s, entrenado para identificar personajes
-del cine de horror clásico y del género slasher:
+Entrenamiento de un modelo YOLOv8s para identificar los siguientes personajes
+del cine de horror clásico en condiciones ocluidas:
 - Jason Voorhees
 - Michael Myers
 - Ghostface
 - Chucky
 - Pennywise
+
+Dataset usado para el entrenamiento: https://universe.roboflow.com/juans-workspace-hpsco/horror-character-detection
 # Librerias Necesarias
 - os
 - glob
